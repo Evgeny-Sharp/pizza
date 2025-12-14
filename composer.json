@@ -1,0 +1,15 @@
+{
+    "name": "admin/pizza",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Pizza\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "EvgenySharp",
+            "email": "shkola-24a@mail.ru"
+        }
+    ],
+    "require": {}
+}
